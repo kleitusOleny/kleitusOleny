@@ -725,12 +725,21 @@ def stack_icon_svg(name: str, cx: float, cy: float, color: str) -> str:
             '<line x1="17" y1="19" x2="17" y2="23"/>'
             "</g>"
         )
-    if "postgres" in key:
+    if "postgres" in key or "mysql" in key:
         return (
             f'<g transform="translate({cx - 14},{cy - 14})" fill="none" stroke="{color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
             '<ellipse cx="14" cy="7" rx="9" ry="3.5"/>'
             '<path d="M5 7v14c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5V7"/>'
             '<path d="M5 14c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5"/>'
+            "</g>"
+        )
+    if "python" in key:
+        return (
+            f'<g transform="translate({cx - 14},{cy - 14})" fill="none" stroke="{color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M14 3c-4 0-4.5 1.8-4.5 4v2h9v1.5H7.5C4.5 10.5 3 12 3 15s1.5 4.5 4.5 4.5H9v-3c0-2 1.5-3.5 3.5-3.5h5c2 0 3.5-1.5 3.5-3.5V7c0-2.2-1.5-4-7-4z"/>'
+            '<path d="M14 25c4 0 4.5-1.8 4.5-4v-2h-9v-1.5h11c3 0 4.5-1.5 4.5-4.5s-1.5-4.5-4.5-4.5H19v3c0 2-1.5 3.5-3.5 3.5h-5c-2 0-3.5 1.5-3.5 3.5V21c0 2.2 1.5 4 7 4z"/>'
+            f'<circle cx="11.5" cy="6.2" r="0.9" fill="{color}" stroke="none"/>'
+            f'<circle cx="16.5" cy="21.8" r="0.9" fill="{color}" stroke="none"/>'
             "</g>"
         )
     if "redis" in key:
