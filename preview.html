@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oleny — GitHub Profile README Preview</title>
+  <style>
+    :root {
+      --page-bg: #010409;
+      --frame-bg: #0d1117;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #ff4d2e;
+    }
+    html[data-theme="light"] {
+      --page-bg: #f6f8fa;
+      --frame-bg: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #cf222e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .toolbar {
+      max-width: 960px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: var(--frame-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .toolbar .title { color: var(--muted); }
+    .toolbar .title strong { color: var(--accent); }
+    .toggle-btn {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 12px;
+    }
+    .toggle-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .readme-frame {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      background: var(--frame-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .readme-frame img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      width: 900px;
+      max-width: 100%;
+    }
+    .two-col a { display: block; text-decoration: none; }
+    .socials {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      width: 900px;
+      max-width: 100%;
+    }
+    .socials a { display: block; text-decoration: none; }
+    @media (max-width: 780px) {
+      .two-col, .socials { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="title"><strong>Oleny</strong> / README.md local preview</div>
+    <button class="toggle-btn" id="themeToggle" type="button">Switch to Light Mode</button>
+  </div>
+
+  <main class="readme-frame">
+    <img data-card="banner" alt="Oleny header banner" />
+    <img data-card="git-log" alt="Career timeline git log" />
+    <img data-card="stack" alt="Technology stack grid" />
+    <div class="two-col">
+      <img data-card="stats" alt="GitHub stats" />
+      <img data-card="languages" alt="Top languages" />
+    </div>
+    <img data-card="heatmap" alt="Contribution heatmap" />
+    <img data-card="projects-header" alt="Featured projects header" />
+    <div class="two-col">
+      <a href="https://github.com/owner/repo-1" target="_blank" rel="noreferrer"><img data-card="project-1" alt="Project 1" /></a>
+      <a href="https://github.com/owner/repo-2" target="_blank" rel="noreferrer"><img data-card="project-2" alt="Project 2" /></a>
+      <a href="https://github.com/owner/repo-3" target="_blank" rel="noreferrer"><img data-card="project-3" alt="Project 3" /></a>
+      <a href="https://github.com/owner/repo-4" target="_blank" rel="noreferrer"><img data-card="project-4" alt="Project 4" /></a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/kleitusOleny" target="_blank" rel="noreferrer"><img data-card="social-github" alt="GitHub" /></a>
+      <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer"><img data-card="social-linkedin" alt="LinkedIn" /></a>
+      <a href="mailto:YOUR_EMAIL"><img data-card="social-email" alt="Email" /></a>
+      <a href="https://YOUR_WEBSITE" target="_blank" rel="noreferrer"><img data-card="social-website" alt="Website" /></a>
+    </div>
+    <img data-card="footer" alt="Footer push status" />
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const btn = document.getElementById("themeToggle");
+    function applyTheme(theme) {
+      root.setAttribute("data-theme", theme);
+      document.querySelectorAll("img[data-card]").forEach((img) => {
+        const name = img.getAttribute("data-card");
+        img.src = `assets/cards/${name}-${theme}.svg`;
+      });
+      btn.textContent = theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode";
+    }
+    btn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+    applyTheme("dark");
+  </script>
+</body>
+</html>

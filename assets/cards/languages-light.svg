@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="246" viewBox="0 0 442 246" role="img" aria-label="Top programming languages">
+<rect x="0.5" y="0.5" width="441" height="245" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="22" cy="22" r="4.5" fill="#cf222e"/>
+<circle cx="37" cy="22" r="4.5" fill="#e34c26" fill-opacity="0.75"/>
+<circle cx="52" cy="22" r="4.5" fill="#d96b27" fill-opacity="0.55"/>
+<text x="70" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#cf222e">$ <tspan fill="#1f2328">cloc --languages</tspan></text>
+<line x1="16" y1="40" x2="426" y2="40" stroke="#d0d7de" stroke-width="1"/>
+<text x="422" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">by bytes</text>
+<text x="24" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Java</text>
+<rect x="126" y="66" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="66" width="123.7" height="14" rx="4" fill="#cf222e"/>
+<text x="418" y="77" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">52.4%</text>
+<text x="24" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Kotlin</text>
+<rect x="126" y="94" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="94" width="34.9" height="14" rx="4" fill="#e34c26"/>
+<text x="418" y="105" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">14.8%</text>
+<text x="24" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">SQL</text>
+<rect x="126" y="122" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="122" width="26.4" height="14" rx="4" fill="#d96b27"/>
+<text x="418" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">11.2%</text>
+<text x="24" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Shell</text>
+<rect x="126" y="150" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="150" width="22.7" height="14" rx="4" fill="#cf222e"/>
+<text x="418" y="161" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">9.6%</text>
+<text x="24" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Dockerfile</text>
+<rect x="126" y="178" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="178" width="15.1" height="14" rx="4" fill="#e34c26"/>
+<text x="418" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">6.4%</text>
+<text x="24" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Python</text>
+<rect x="126" y="206" width="236" height="14" rx="4" fill="#eaeef2"/>
+<rect x="126" y="206" width="13.2" height="14" rx="4" fill="#57606a"/>
+<text x="418" y="217" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">5.6%</text>
+</svg>

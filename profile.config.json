@@ -1,0 +1,96 @@
+{
+  "display_name": "Oleny",
+  "github_username": "kleitusOleny",
+  "bio": "Java Developer building backend systems and developer tools.",
+  "avatar_path": "assets/avatar.jpg",
+  "timeline": [
+    {
+      "hash": "a9f3c21",
+      "branch": "HEAD -> main",
+      "date": "2026",
+      "title": "Current milestone",
+      "detail": "Building resilient backend services and open-source developer tools.",
+      "accent": "primary"
+    },
+    {
+      "hash": "6e1b84d",
+      "branch": "feat",
+      "date": "2024",
+      "title": "Previous milestone",
+      "detail": "Deepened focus on Java, Spring Boot, distributed systems, and containers.",
+      "accent": "secondary"
+    },
+    {
+      "hash": "0c4a110",
+      "branch": "init",
+      "date": "2022",
+      "title": "Joined GitHub",
+      "detail": "Initial commit and start of the software engineering journey.",
+      "accent": "muted"
+    }
+  ],
+  "tech_stack": [
+    "Java",
+    "Spring Boot",
+    "Maven",
+    "Gradle",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "Git",
+    "Linux"
+  ],
+  "featured_projects": [
+    {
+      "repo": "owner/repo-1",
+      "description": "High-throughput REST API gateway built with Java and Spring Boot.",
+      "language": "Java",
+      "stars": 142
+    },
+    {
+      "repo": "owner/repo-2",
+      "description": "Lightweight CLI scaffolding and migration tool for PostgreSQL schemas.",
+      "language": "Java",
+      "stars": 89
+    },
+    {
+      "repo": "owner/repo-3",
+      "description": "Redis-backed distributed rate limiter library with Spring auto-config.",
+      "language": "Java",
+      "stars": 64
+    },
+    {
+      "repo": "owner/repo-4",
+      "description": "Containerized observability stack templates for Docker and Kubernetes.",
+      "language": "Shell",
+      "stars": 51
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@kleitusOleny",
+      "url": "https://github.com/kleitusOleny"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/YOUR_LINKEDIN",
+      "url": "https://linkedin.com/in/YOUR_LINKEDIN"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "YOUR_EMAIL",
+      "url": "mailto:YOUR_EMAIL"
+    },
+    {
+      "id": "website",
+      "label": "Website",
+      "handle": "YOUR_WEBSITE",
+      "url": "https://YOUR_WEBSITE"
+    }
+  ]
+}

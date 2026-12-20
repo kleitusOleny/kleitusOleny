@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-label="Career timeline git log">
+<rect x="0.5" y="0.5" width="899" height="251" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="22" cy="22" r="4.5" fill="#cf222e"/>
+<circle cx="37" cy="22" r="4.5" fill="#e34c26" fill-opacity="0.75"/>
+<circle cx="52" cy="22" r="4.5" fill="#d96b27" fill-opacity="0.55"/>
+<text x="70" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#cf222e">$ <tspan fill="#1f2328">git log --graph</tspan></text>
+<line x1="16" y1="40" x2="884" y2="40" stroke="#d0d7de" stroke-width="1"/>
+<text x="880" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">3 commits</text>
+<line x1="46" y1="76" x2="46" y2="200" stroke="#e34c26" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="46" cy="76" r="11" fill="#cf222e" fill-opacity="0.22"/>
+<circle cx="46" cy="76" r="6" fill="#cf222e" stroke="#ffffff" stroke-width="2"/>
+<text x="74" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#d96b27">a9f3c21</text>
+<rect x="142" y="65" width="114" height="20" rx="4" fill="#cf222e" fill-opacity="0.16" stroke="#cf222e" stroke-opacity="0.55" stroke-width="1"/>
+<text x="199.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#cf222e">HEAD -&gt; main</text>
+<text x="272" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1f2328">Current milestone</text>
+<text x="272" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">Building resilient backend services and open-source developer tools.</text>
+<text x="874" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">2026</text>
+<circle cx="46" cy="138" r="6" fill="#d96b27" stroke="#ffffff" stroke-width="2"/>
+<text x="74" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#d96b27">6e1b84d</text>
+<rect x="142" y="127" width="56" height="20" rx="4" fill="#d96b27" fill-opacity="0.16" stroke="#d96b27" stroke-opacity="0.55" stroke-width="1"/>
+<text x="170.0" y="141" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#d96b27">feat</text>
+<text x="214" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1f2328">Previous milestone</text>
+<text x="214" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">Deepened focus on Java, Spring Boot, distributed systems, and containers.</text>
+<text x="874" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">2024</text>
+<circle cx="46" cy="200" r="6" fill="#57606a" stroke="#ffffff" stroke-width="2"/>
+<text x="74" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#d96b27">0c4a110</text>
+<rect x="142" y="189" width="56" height="20" rx="4" fill="#57606a" fill-opacity="0.16" stroke="#57606a" stroke-opacity="0.55" stroke-width="1"/>
+<text x="170.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#57606a">init</text>
+<text x="214" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1f2328">Joined GitHub</text>
+<text x="214" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">Initial commit and start of the software engineering journey.</text>
+<text x="874" y="204" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">2022</text>
+</svg>
