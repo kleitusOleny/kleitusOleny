@@ -797,6 +797,159 @@ def stack_icon_svg(name: str, cx: float, cy: float, color: str) -> str:
     )
 
 
+def render_icpc(config: dict[str, Any], theme_name: str, theme: dict[str, Any]) -> str:
+    icpc = config.get("icpc", {})
+    width, height = 900, 368
+    role = str(icpc.get("role", "ICPC Contestant"))
+    handle_name = str(icpc.get("handle_name", config.get("display_name", "Oleny")))
+    university = str(icpc.get("university", ""))
+    contests_count = str(icpc.get("contests_count", "8"))
+    main_lang = str(icpc.get("main_lang", "Java / Python"))
+    focus = str(icpc.get("focus", "Segment Tree, DP, Math"))
+    best_regional = str(icpc.get("best_regional", ""))
+    practice_repo = str(icpc.get("practice_repo", ""))
+    seasons = icpc.get("seasons", [])
+    topics = icpc.get("topics", [])[:3]
+
+    right_hdr = f"{handle_name} // {university}" if university else handle_name
+
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="ICPC competitive programming profile">',
+        "<defs>",
+        f'<linearGradient id="icpc-bar-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">',
+        f'<stop offset="0%" stop-color="{theme["accent_primary"]}"/>',
+        f'<stop offset="60%" stop-color="{theme["accent_alt"]}"/>',
+        f'<stop offset="100%" stop-color="{theme["accent_secondary"]}"/>',
+        "</linearGradient>",
+        "</defs>",
+    ]
+    parts.extend(card_frame(width, height, theme, command="./icpc --profile", right_label=right_hdr))
+
+    # Top KPI strip (4 compact terminal boxes)
+    kpis = [
+        ("ROLE", role, 12.2),
+        ("CONTESTS", contests_count, 12.2),
+        ("MAIN LANG", main_lang, 12.2),
+        ("FOCUS", focus, 11.0),
+    ]
+    kpi_w = 204
+    kpi_gap = 12
+    kpi_x0 = 24
+    kpi_y = 54
+    for i, (label, val, fs) in enumerate(kpis):
+        kx = kpi_x0 + i * (kpi_w + kpi_gap)
+        parts.append(
+            f'<rect x="{kx}" y="{kpi_y}" width="{kpi_w}" height="48" rx="6" fill="{theme["surface"]}" stroke="{theme["border"]}" stroke-width="1"/>'
+        )
+        parts.append(
+            f'<rect x="{kx}" y="{kpi_y}" width="3" height="48" rx="1.5" fill="{theme["accent_primary"] if i % 2 == 0 else theme["accent_secondary"]}"/>'
+        )
+        parts.append(
+            f'<text x="{kx + 14}" y="{kpi_y + 18}" font-family="{FONT_FAMILY}" font-size="9.5" font-weight="600" fill="{theme["text_muted"]}">{esc(label)}</text>'
+        )
+        parts.append(
+            f'<text x="{kx + 14}" y="{kpi_y + 37}" font-family="{FONT_FAMILY}" font-size="{fs}" font-weight="700" fill="{theme["text_bright"]}">{esc(val)}</text>'
+        )
+
+    def draw_contest_row(rx: int, y: int, rw: int, entry: dict[str, Any]) -> None:
+        tag = str(entry.get("tag", "CON"))
+        event = str(entry.get("event", ""))
+        rank = str(entry.get("rank", ""))
+        note = str(entry.get("note", ""))
+        if tag == "REG":
+            tag_color = theme["accent_primary"]
+        elif tag == "NAT":
+            tag_color = theme["accent_alt"]
+        else:
+            tag_color = theme["accent_secondary"]
+
+        parts.append(
+            f'<rect x="{rx}" y="{y}" width="{rw}" height="28" rx="5" fill="{theme["surface"]}" stroke="{theme["border"]}" stroke-width="1"/>'
+        )
+        parts.append(
+            f'<rect x="{rx + 6}" y="{y + 5.5}" width="38" height="17" rx="3" fill="{tag_color}" fill-opacity="0.16" stroke="{tag_color}" stroke-opacity="0.55" stroke-width="1"/>'
+        )
+        parts.append(
+            f'<text x="{rx + 25}" y="{y + 17.5}" text-anchor="middle" font-family="{FONT_FAMILY}" font-size="9.5" font-weight="700" fill="{tag_color}">{esc(tag)}</text>'
+        )
+        parts.append(
+            f'<text x="{rx + 54}" y="{y + 17.5}" font-family="{FONT_FAMILY}" font-size="11.2" font-weight="600" fill="{theme["text_bright"]}">{esc(event)}</text>'
+        )
+        rank_text = f"{rank} | {note}" if note else rank
+        parts.append(
+            f'<text x="{rx + rw - 10}" y="{y + 17.5}" text-anchor="end" font-family="{FONT_FAMILY}" font-size="10.2" font-weight="600" fill="{tag_color if tag == "REG" else theme["text_muted"]}">{esc(rank_text)}</text>'
+        )
+
+    # Vertical divider between seasons
+    parts.append(f'<line x1="450" y1="118" x2="450" y2="322" stroke="{theme["border"]}" stroke-width="1" stroke-dasharray="3,4"/>')
+
+    # Left column: 2026-2027 Season + Core Focus bars
+    col_l_x = 24
+    col_w = 408
+    if len(seasons) >= 1:
+        s1 = seasons[0]
+        parts.append(
+            f'<text x="{col_l_x}" y="132" font-family="{FONT_FAMILY}" font-size="11" font-weight="700" fill="{theme["accent_secondary"]}">// {esc(s1.get("label", "2026-2027"))}</text>'
+        )
+        parts.append(
+            f'<text x="{col_l_x + col_w}" y="132" text-anchor="end" font-family="{FONT_FAMILY}" font-size="9.5" fill="{theme["text_muted"]}">{esc(s1.get("team_note", ""))}</text>'
+        )
+        for idx, entry in enumerate(s1.get("entries", [])[:3]):
+            draw_contest_row(col_l_x, 144 + idx * 34, col_w, entry)
+
+    # Left bottom: Core Focus bars
+    parts.append(
+        f'<text x="{col_l_x}" y="264" font-family="{FONT_FAMILY}" font-size="10.5" font-weight="700" fill="{theme["accent_secondary"]}">// CORE FOCUS</text>'
+    )
+    ty0 = 276
+    for i, item in enumerate(topics):
+        name = str(item.get("name", ""))
+        detail = str(item.get("detail", ""))
+        lvl = max(0, min(100, int(item.get("level", 75))))
+        y = ty0 + i * 19
+        parts.append(
+            f'<text x="{col_l_x}" y="{y + 6}" font-family="{FONT_FAMILY}" font-size="10" font-weight="600" fill="{theme["text_bright"]}">{esc(name)}'
+            f' <tspan font-weight="400" font-size="9" fill="{theme["text_muted"]}">({esc(detail)})</tspan></text>'
+        )
+        bar_x = col_l_x + 258
+        bar_w = col_w - 258
+        fill_w = max(8.0, (lvl / 100.0) * bar_w)
+        parts.append(f'<rect x="{bar_x}" y="{y - 1}" width="{bar_w}" height="6" rx="3" fill="{theme["track"]}"/>')
+        parts.append(f'<rect x="{bar_x}" y="{y - 1}" width="{fill_w:.1f}" height="6" rx="3" fill="url(#icpc-bar-{theme_name})"/>')
+
+    # Right column: 2025-2026 Season (all 5 contests)
+    col_r_x = 468
+    if len(seasons) >= 2:
+        s2 = seasons[1]
+        parts.append(
+            f'<text x="{col_r_x}" y="132" font-family="{FONT_FAMILY}" font-size="11" font-weight="700" fill="{theme["accent_secondary"]}">// {esc(s2.get("label", "2025-2026"))}</text>'
+        )
+        parts.append(
+            f'<text x="{col_r_x + col_w}" y="132" text-anchor="end" font-family="{FONT_FAMILY}" font-size="9.5" fill="{theme["text_muted"]}">Team: {esc(s2.get("team_note", ""))}</text>'
+        )
+        for idx, entry in enumerate(s2.get("entries", [])[:5]):
+            draw_contest_row(col_r_x, 144 + idx * 34, col_w, entry)
+
+    # Bottom status line
+    parts.append(f'<line x1="24" y1="334" x2="{width - 24}" y2="334" stroke="{theme["border"]}" stroke-width="1"/>')
+    parts.append(
+        f'<text x="26" y="353" font-family="{FONT_FAMILY}" font-size="11" fill="{theme["text_muted"]}">'
+        f'verdict: <tspan fill="{theme["accent_primary"]}" font-weight="700">[AC]</tspan>'
+        f'   |   lang: <tspan fill="{theme["text_bright"]}">{esc(main_lang)}</tspan>'
+        + (f'   |   best regional: <tspan fill="{theme["accent_secondary"]}" font-weight="600">{esc(best_regional)}</tspan>' if best_regional else "")
+        + "</text>"
+    )
+    if practice_repo:
+        parts.append(
+            f'<text x="{width - 26}" y="353" text-anchor="end" font-family="{FONT_FAMILY}" font-size="10.5" fill="{theme["text_muted"]}">'
+            f'practice: <tspan fill="{theme["accent_secondary"]}" font-weight="600">{esc(practice_repo)}</tspan>'
+            "</text>"
+        )
+
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
 def render_stack(config: dict[str, Any], theme_name: str, theme: dict[str, Any]) -> str:
     items = list(config.get("tech_stack", []))
     cols = 5
@@ -1193,6 +1346,10 @@ def build_readme(config: dict[str, Any], data: dict[str, Any]) -> str:
 
 <br/>
 
+{picture_tag("icpc", "ICPC competitive programming profile")}
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" align="center">{picture_tag("stats", "GitHub stats")}</td>
@@ -1245,6 +1402,8 @@ def main() -> None:
         write_card(f"banner-{theme_name}.svg", render_banner(config, theme_name, theme))
         write_card(f"git-log-{theme_name}.svg", render_git_log(config, theme_name, theme))
         write_card(f"stack-{theme_name}.svg", render_stack(config, theme_name, theme))
+        if config.get("icpc"):
+            write_card(f"icpc-{theme_name}.svg", render_icpc(config, theme_name, theme))
         write_card(f"stats-{theme_name}.svg", render_stats(data, theme_name, theme))
         write_card(f"languages-{theme_name}.svg", render_languages(data, theme_name, theme))
         write_card(f"heatmap-{theme_name}.svg", render_heatmap(data, theme_name, theme))

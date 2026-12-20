@@ -24,6 +24,14 @@
 
 <br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/icpc-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/icpc-light.svg">
+  <img alt="ICPC competitive programming profile" src="assets/cards/icpc-dark.svg">
+</picture>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" align="center"><picture>

@@ -41,6 +41,43 @@
     "Git",
     "Linux"
   ],
+  "icpc": {
+    "role": "ICPC Contestant",
+    "handle_name": "Phu Vinh Nguyen",
+    "university": "HCMUAF",
+    "contests_count": "8 (2025 - 2027)",
+    "main_lang": "Java / Python",
+    "focus": "Segment Tree, DP, Math",
+    "best_regional": "#102 Danang",
+    "practice_repo": "kleitusOleny/ICPCLearn",
+    "seasons": [
+      {
+        "label": "2026-2027 SEASON",
+        "team_note": "The Thirty-Six Stratagems | Ba Khi",
+        "entries": [
+          { "tag": "REG", "event": "Asia Danang Regional", "rank": "#102", "note": "HM" },
+          { "tag": "NAT", "event": "Vietnam National", "rank": "#194", "note": "" },
+          { "tag": "PRO", "event": "Vietnam Southern Prov.", "rank": "Ba Khi", "note": "" }
+        ]
+      },
+      {
+        "label": "2025-2026 SEASON",
+        "team_note": "NLU-First",
+        "entries": [
+          { "tag": "REG", "event": "Asia HCMC Regional", "rank": "#117", "note": "HM" },
+          { "tag": "PRO", "event": "Vietnam Southern Prov.", "rank": "#87", "note": "" },
+          { "tag": "PRO", "event": "Vietnam Northern Prov.", "rank": "#179", "note": "" },
+          { "tag": "PRO", "event": "Vietnam Central Prov.", "rank": "#344", "note": "HM" },
+          { "tag": "NAT", "event": "Vietnam National", "rank": "#417", "note": "HM" }
+        ]
+      }
+    ],
+    "topics": [
+      { "name": "Segment Tree", "detail": "Lazy, Range Query", "level": 90 },
+      { "name": "Dynamic Programming", "detail": "State, Bitmask, Tree", "level": 84 },
+      { "name": "Math", "detail": "Number Theory, Comb.", "level": 78 }
+    ]
+  },
   "featured_projects": [
     {
       "repo": "owner/repo-1",
