@@ -1197,6 +1197,7 @@ def build_readme(config: dict[str, Any], data: dict[str, Any]) -> str:
 
 <br/>
 
+<!-- Featured Projects section (hidden; remove comment markers to re-enable)
 {picture_tag("projects-header", "Featured projects header")}
 
 <table>
@@ -1204,6 +1205,7 @@ def build_readme(config: dict[str, Any], data: dict[str, Any]) -> str:
 </table>
 
 <br/>
+-->
 
 <table>
   <tr>

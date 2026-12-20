@@ -49,6 +49,7 @@
 
 <br/>
 
+<!-- Featured Projects section (hidden; remove comment markers to re-enable)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/projects-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/projects-header-light.svg">
@@ -83,6 +84,7 @@
 </table>
 
 <br/>
+-->
 
 <table>
   <tr>
