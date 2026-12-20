@@ -57,27 +57,27 @@
 
 <table>
     <tr>
-      <td width="50%" valign="top"><a href="https://github.com/owner/repo-1"><picture>
+      <td width="50%" valign="top"><a href="https://github.com/kleitusOleny/WebBeginner"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/project-1-light.svg">
-  <img alt="owner/repo-1" src="assets/cards/project-1-dark.svg">
+  <img alt="kleitusOleny/WebBeginner" src="assets/cards/project-1-dark.svg">
 </picture></a></td>
-      <td width="50%" valign="top"><a href="https://github.com/owner/repo-2"><picture>
+      <td width="50%" valign="top"><a href="https://github.com/kleitusOleny/LTW_Nhom19"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/project-2-light.svg">
-  <img alt="owner/repo-2" src="assets/cards/project-2-dark.svg">
+  <img alt="kleitusOleny/LTW_Nhom19" src="assets/cards/project-2-dark.svg">
 </picture></a></td>
     </tr>
     <tr>
-      <td width="50%" valign="top"><a href="https://github.com/owner/repo-3"><picture>
+      <td width="50%" valign="top"><a href="https://github.com/kleitusOleny/TTLTW_Nhom38"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/project-3-light.svg">
-  <img alt="owner/repo-3" src="assets/cards/project-3-dark.svg">
+  <img alt="kleitusOleny/TTLTW_Nhom38" src="assets/cards/project-3-dark.svg">
 </picture></a></td>
-      <td width="50%" valign="top"><a href="https://github.com/owner/repo-4"><picture>
+      <td width="50%" valign="top"><a href="https://github.com/kleitusOleny/ICPCLearn"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/project-4-light.svg">
-  <img alt="owner/repo-4" src="assets/cards/project-4-dark.svg">
+  <img alt="kleitusOleny/ICPCLearn" src="assets/cards/project-4-dark.svg">
 </picture></a></td>
     </tr>
 </table>

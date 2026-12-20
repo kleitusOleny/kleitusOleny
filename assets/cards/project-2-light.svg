@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="442" height="134" viewBox="0 0 442 134" role="img" aria-label="owner/repo-2 repository card">
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="134" viewBox="0 0 442 134" role="img" aria-label="kleitusOleny/LTW_Nhom19 repository card">
 <rect x="0.5" y="0.5" width="441" height="133" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 <rect x="0.5" y="0.5" width="4" height="133" rx="2" fill="#cf222e"/>
-<text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#1f2328">owner/repo-2</text>
+<text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#1f2328">kleitusOleny/LTW_Nhom19</text>
 <text x="422" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">[repo]</text>
-<text x="24" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">Lightweight CLI scaffolding and migration tool for</text>
-<text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">PostgreSQL schemas.</text>
+<text x="24" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">Web bán rượu vang và đồ uống cao cấp</text>
 <line x1="24" y1="98" x2="422" y2="98" stroke="#d0d7de" stroke-width="1" stroke-opacity="0.7"/>
 <circle cx="30" cy="116" r="5" fill="#cf222e"/>
 <text x="42" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Java</text>
 <g transform="translate(362, 109)" fill="#d96b27"><polygon points="6,0.8 7.7,4.2 11.5,4.8 8.7,7.5 9.4,11.2 6,9.4 2.6,11.2 3.3,7.5 0.5,4.8 4.3,4.2"/></g>
-<text x="422" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">89</text>
+<text x="422" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">3</text>
 </svg>
