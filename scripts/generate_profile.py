@@ -245,7 +245,12 @@ def fetch_github_data(config: dict[str, Any]) -> dict[str, Any]:
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: {field: UPDATED_AT, direction: DESC}) {
           totalCount
           nodes {
+            name
+            nameWithOwner
+            description
             stargazerCount
+            updatedAt
+            primaryLanguage { name }
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
@@ -303,24 +308,48 @@ def fetch_github_data(config: dict[str, Any]) -> dict[str, Any]:
 
         total, current, longest = compute_streaks(days)
 
+        configured_projects = config.get("featured_projects", [])[:4]
+        has_placeholders = (not configured_projects) or all(
+            str(p.get("repo", "")).startswith("owner/repo-") for p in configured_projects
+        )
         projects: list[dict[str, Any]] = []
-        for item in config.get("featured_projects", [])[:4]:
-            repo_full = str(item.get("repo", "")).strip()
-            if "/" in repo_full and not repo_full.startswith("owner/repo-"):
-                try:
-                    info = github_rest(f"/repos/{repo_full}", token)
-                    projects.append(
-                        {
-                            "repo": info.get("full_name", repo_full),
-                            "description": info.get("description") or item.get("description", ""),
-                            "language": info.get("language") or item.get("language", "Java"),
-                            "stars": int(info.get("stargazers_count", 0)),
-                        }
-                    )
-                    continue
-                except (urllib.error.URLError, KeyError, ValueError):
-                    pass
-            projects.append(item)
+        if has_placeholders:
+            candidates = [
+                n for n in repos["nodes"]
+                if str(n.get("name", "")).lower() != username.lower()
+            ]
+            candidates.sort(
+                key=lambda n: (int(n.get("stargazerCount", 0)), str(n.get("updatedAt", ""))),
+                reverse=True,
+            )
+            for node in candidates[:4]:
+                pl = node.get("primaryLanguage") or {}
+                projects.append(
+                    {
+                        "repo": node.get("nameWithOwner") or f"{username}/{node.get('name', 'repo')}",
+                        "description": node.get("description") or "No description provided.",
+                        "language": pl.get("name") or "Other",
+                        "stars": int(node.get("stargazerCount", 0)),
+                    }
+                )
+        else:
+            for item in configured_projects:
+                repo_full = str(item.get("repo", "")).strip()
+                if "/" in repo_full and not repo_full.startswith("owner/repo-"):
+                    try:
+                        info = github_rest(f"/repos/{repo_full}", token)
+                        projects.append(
+                            {
+                                "repo": info.get("full_name", repo_full),
+                                "description": info.get("description") or item.get("description", ""),
+                                "language": info.get("language") or item.get("language", "Java"),
+                                "stars": int(info.get("stargazers_count", 0)),
+                            }
+                        )
+                        continue
+                    except (urllib.error.URLError, KeyError, ValueError):
+                        pass
+                projects.append(item)
 
         return {
             "source": "github-api",
