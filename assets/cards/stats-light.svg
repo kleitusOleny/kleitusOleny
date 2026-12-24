@@ -18,16 +18,16 @@
 <line x1="28" y1="80.0" x2="414" y2="80.0" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3,4" stroke-opacity="0.7"/>
 <line x1="28" y1="198" x2="414" y2="198" stroke="#d0d7de" stroke-width="1"/>
 <rect x="42.0" y="80.0" width="46" height="118.0" rx="4" fill="url(#vbar-light)"/>
-<text x="65.0" y="72.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">543</text>
+<text x="65.0" y="72.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">547</text>
 <text x="65.0" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">Commits</text>
 <rect x="120.0" y="168.0" width="46" height="30.0" rx="4" fill="url(#vbar-light)"/>
-<text x="143.0" y="160.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">138</text>
+<text x="143.0" y="160.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">139</text>
 <text x="143.0" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">PRs</text>
 <rect x="198.0" y="190.4" width="46" height="7.6" rx="4" fill="url(#vbar-light)"/>
 <text x="221.0" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">35</text>
 <text x="221.0" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">Issues</text>
-<rect x="276.0" y="191.9" width="46" height="6.1" rx="4" fill="url(#vbar-light)"/>
-<text x="299.0" y="183.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">28</text>
+<rect x="276.0" y="192.0" width="46" height="6.0" rx="4" fill="url(#vbar-light)"/>
+<text x="299.0" y="184.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">28</text>
 <text x="299.0" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">Stars</text>
 <rect x="354.0" y="192.0" width="46" height="6.0" rx="4" fill="url(#vbar-light)"/>
 <text x="377.0" y="184.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1f2328">21</text>

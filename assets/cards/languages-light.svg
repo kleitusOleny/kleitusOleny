@@ -8,26 +8,26 @@
 <text x="422" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606a">by bytes</text>
 <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Java</text>
 <rect x="126" y="66" width="236" height="14" rx="4" fill="#eaeef2"/>
-<rect x="126" y="66" width="145.4" height="14" rx="4" fill="#cf222e"/>
-<text x="418" y="77" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">61.6%</text>
+<rect x="126" y="66" width="142.5" height="14" rx="4" fill="#cf222e"/>
+<text x="418" y="77" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">60.4%</text>
 <text x="24" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">TypeScript</text>
 <rect x="126" y="94" width="236" height="14" rx="4" fill="#eaeef2"/>
-<rect x="126" y="94" width="39.4" height="14" rx="4" fill="#e34c26"/>
-<text x="418" y="105" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">16.7%</text>
+<rect x="126" y="94" width="43.4" height="14" rx="4" fill="#e34c26"/>
+<text x="418" y="105" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">18.4%</text>
 <text x="24" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">CSS</text>
 <rect x="126" y="122" width="236" height="14" rx="4" fill="#eaeef2"/>
-<rect x="126" y="122" width="20.5" height="14" rx="4" fill="#d96b27"/>
-<text x="418" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">8.7%</text>
+<rect x="126" y="122" width="20.1" height="14" rx="4" fill="#d96b27"/>
+<text x="418" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">8.5%</text>
 <text x="24" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Svelte</text>
 <rect x="126" y="150" width="236" height="14" rx="4" fill="#eaeef2"/>
-<rect x="126" y="150" width="16.5" height="14" rx="4" fill="#cf222e"/>
-<text x="418" y="161" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">7.0%</text>
+<rect x="126" y="150" width="16.3" height="14" rx="4" fill="#cf222e"/>
+<text x="418" y="161" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">6.9%</text>
 <text x="24" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Jupyter Notebook</text>
 <rect x="126" y="178" width="236" height="14" rx="4" fill="#eaeef2"/>
-<rect x="126" y="178" width="7.1" height="14" rx="4" fill="#e34c26"/>
-<text x="418" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">3.0%</text>
+<rect x="126" y="178" width="6.8" height="14" rx="4" fill="#e34c26"/>
+<text x="418" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">2.9%</text>
 <text x="24" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">Python</text>
 <rect x="126" y="206" width="236" height="14" rx="4" fill="#eaeef2"/>
 <rect x="126" y="206" width="4.0" height="14" rx="4" fill="#57606a"/>
-<text x="418" y="217" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">1.6%</text>
+<text x="418" y="217" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606a">1.5%</text>
 </svg>
